@@ -24,32 +24,36 @@
 
 ## Sobre
 
-Aplicacao de chat baseada em Django (Django-ChatApp) - projeto de aula.
+Aplicacao de chat baseada em Django (Django-ChatApp) - projeto de aula. Estrutura organizada na raiz do repositorio (o projeto Django fica na raiz, sem pasta wrapper extra).
 
 ## Tecnologias
 
 | Tecnologia | Detalhe |
 |---|---|
 | Python (Django) | Linguagem/stack principal |
-| FECAP - Tecnico em Informatica | Instituição / disciplina |
+| FECAP - Tecnico em Informatica | Instituicao / disciplina |
 | 2024 | Ano |
 
 ## Como executar
 
 ```bash
-cd Django-ChatApp-master && pip install -r requirements.txt && python manage.py runserver
+pip install -r requirements.txt
+python manage.py migrate
+python manage.py runserver
 ```
 
 ## Estrutura
 
-Projeto Django dentro da pasta `Django-ChatApp-master/`.
+- `manage.py` / `PyChat/` / `chat/` / `registration/` - app Django
+- `static/` / `assets/` - arquivos estaticos
+- `pyproject.toml` / `poetry.lock` - dependencias (Replit)
 
 ## Contexto
 
 - **Instituição:** FECAP - Tecnico em Informatica
 - **Ano:** 2024
-- **Tipo:** Projeto escolar / exercício
-- **Repositório original:** `chat-diferenciado`
+- **Tipo:** Projeto escolar / exercicio
+- **Repositório original:** `chat-diferenciado` (importado do Replit)
 
 ## Licença
 
